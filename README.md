@@ -5,7 +5,7 @@ It includes scripts to install Netdata, generate test load, and clean up the sys
 
 ---
 
-## 🚀 Features
+## Features
 - Install Netdata on a Linux system
 - Monitor system metrics: CPU, memory, disk I/O
 - Access dashboard at `http://<server-ip>:19999`
@@ -15,14 +15,14 @@ It includes scripts to install Netdata, generate test load, and clean up the sys
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 - `setup.sh` → Installs & configures Netdata (with alerts + StatsD enabled)
 - `test_dashboard.sh` → Generates synthetic load & sends demo metrics
 - `cleanup.sh` → Removes Netdata and cleans up configs/logs
 
 ---
 
-## 🔧 Usage
+## Usage
 
 ### 1. Clone the repo
 ```bash
