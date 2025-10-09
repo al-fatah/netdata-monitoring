@@ -60,5 +60,3 @@ Check charts:
 - Linux server (Ubuntu, Debian, CentOS, Rocky, Fedora, Amazon Linux)
 - Internet access to fetch packages
 - curl, nc (netcat), and optionally stress or stress-ng
-
-https://roadmap.sh/projects/simple-monitoring-dashboard
